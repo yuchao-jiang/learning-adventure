@@ -1,0 +1,1 @@
+(function(root){const base=root.GardenProgress||(typeof require==='function'?require('./garden-progress.js'):null);const api=base.create('emily-prince-v1','prince-progress-restored');root.PrinceProgress=api;if(typeof module!=='undefined')module.exports=api;})(globalThis);

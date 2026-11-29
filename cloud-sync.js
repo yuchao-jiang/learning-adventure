@@ -22,13 +22,14 @@
  // Emily's persistence library stores versioned data; use its own storage key.
  function snapshot(){
    if(child==='emily'){
-     return {...emilyExtras,...(window.PicnicProgress?{picnic:localStorage.getItem(window.PicnicProgress.KEY)||emilyExtras.picnic||null}:{}),...(window.GardenProgress?{garden:localStorage.getItem(window.GardenProgress.KEY)||emilyExtras.garden||null}:{}),...(window.PonyProgress?{pony:localStorage.getItem(window.PonyProgress.KEY)||emilyExtras.pony||null}:{}),storageKey:'emily-adventure-v2',raw:localStorage.getItem('emily-adventure-v2'),shop:localStorage.getItem('emily-shop-v4'),cupcake:localStorage.getItem('emily-cupcake-trial-v1'),parcel:localStorage.getItem('emily-parcel-v1'),rainbow:localStorage.getItem('emily-rainbow-v1'),...(window.EmilyPractice?{firstAttempts:localStorage.getItem(window.EmilyPractice.KEY)||emilyExtras.firstAttempts||null,nextChallenge:localStorage.getItem(window.EmilyPractice.CHALLENGE_KEY)||emilyExtras.nextChallenge||null}:{})};
+     return {...emilyExtras,...(window.PrinceProgress?{prince:localStorage.getItem(window.PrinceProgress.KEY)||emilyExtras.prince||null}:{}),...(window.PicnicProgress?{picnic:localStorage.getItem(window.PicnicProgress.KEY)||emilyExtras.picnic||null}:{}),...(window.GardenProgress?{garden:localStorage.getItem(window.GardenProgress.KEY)||emilyExtras.garden||null}:{}),...(window.PonyProgress?{pony:localStorage.getItem(window.PonyProgress.KEY)||emilyExtras.pony||null}:{}),storageKey:'emily-adventure-v2',raw:localStorage.getItem('emily-adventure-v2'),shop:localStorage.getItem('emily-shop-v4'),cupcake:localStorage.getItem('emily-cupcake-trial-v1'),parcel:localStorage.getItem('emily-parcel-v1'),rainbow:localStorage.getItem('emily-rainbow-v1'),...(window.EmilyPractice?{firstAttempts:localStorage.getItem(window.EmilyPractice.KEY)||emilyExtras.firstAttempts||null,nextChallenge:localStorage.getItem(window.EmilyPractice.CHALLENGE_KEY)||emilyExtras.nextChallenge||null}:{})};
    }
    const notes={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith('jason-reading-notes-v1-'))notes[k]=localStorage.getItem(k)}
    const extra={};for(const [field,model] of [['thinking',window.ThinkingProgress],['readingPaper1',window.ReadingProgress],['weeklyReview',window.WeeklyReviewProgress],['tripWishes',window.TripWishes]])if(model&&localStorage.getItem(model.KEY)!==null)extra[field]=localStorage.getItem(model.KEY);
    return {...jasonExtras,...extra,answers:localStorage.getItem('jason-reading-v1')||'{}',notes,...(localStorage.getItem(AdventureMaths.KEY)!==null?{maths:localStorage.getItem(AdventureMaths.KEY)}:{})};
  }
  function mergeEmilyPractice(data){
+   if(typeof data.prince==='string')window.PrinceProgress?.restore(localStorage,data.prince);
    if(typeof data.picnic==='string')window.PicnicProgress?.restore(localStorage,data.picnic);
    if(typeof data.garden==='string')window.GardenProgress?.restore(localStorage,data.garden);
    if(typeof data.pony==='string')window.PonyProgress?.restore(localStorage,data.pony);
