@@ -8,7 +8,11 @@ const reviewSets=[[
  {id:'review-maths',title:'🧮 Graph clues & outside edges'},
  {id:'review-english',title:'📖 Connect the sentences'},
  {id:'review-thinking',title:'💡 Plan & prove'}
-],null,null,null];
+],[
+ {id:'review-week-2-maths',title:'🧮 Make a plan'},
+ {id:'review-week-2-english',title:'📖 Find the evidence'},
+ {id:'review-week-2-thinking',title:'💡 Count & check'}
+],null,null];
 function status(model,storage,setId){
  try{const rows=Object.values(model.load(storage).attempts).filter(a=>a.setId===setId);
  return rows.some(a=>a.phase==='done')?'completed':rows.length?'in-progress':'ready';

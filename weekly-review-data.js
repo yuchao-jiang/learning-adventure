@@ -36,6 +36,30 @@
     "bonus-picnic": {
       "title": "The picnic bag",
       "text": "On the morning of the school picnic, heavy clouds covered the sky. By the time Leo packed his bag, the sun had come out. He put his raincoat back in the cupboard. [Gap] At lunchtime, a shower sent the children running for shelter, and Leo was glad that his raincoat was in his bag."
+    },
+    "w2-muffins": {
+      "title": "Packing the muffins",
+      "text": "A baker makes 4 full trays of muffins. Each tray holds 6 muffins.\n\nShe puts 6 muffins aside for her family. She packs all the remaining muffins into boxes, with 3 muffins in each box."
+    },
+    "w2-cards": {
+      "title": "The card packs",
+      "text": "There are 92 picture cards. They are shared equally between 4 packs, with no cards left over."
+    },
+    "w2-drummer": {
+      "title": "The new drummer",
+      "text": "Sam practised the rhythm on his desk before music class. He could play it without stopping.\n\nWhen the teacher asked for a volunteer, Sam started to raise his hand. Then he noticed the older children watching and lowered it again.\n\nAfter class, he waited until the room was nearly empty.\n\n“Could I try the drum now?” he asked hesitantly.\n\nThe teacher nodded. Sam played the rhythm correctly."
+    },
+    "w2-window": {
+      "title": "The bird-watching window",
+      "text": "The children made a bird-watching corner beside a classroom window. They put cushions on the floor and left a notebook nearby.\n\nAt first, whenever a bird landed outside, several children rushed to the window and shouted. The bird usually flew away before anyone could draw it.\n\n[Gap]\n\nSoon, the birds stayed longer, and the notebook began to fill with drawings."
+    },
+    "w2-show": {
+      "title": "The puppet show",
+      "text": "A puppet show runs from Monday 3 March to Sunday 16 March, including both dates.\n\nThere is one performance every evening.\n\nOn Wednesdays and Saturdays, there is also one afternoon performance."
+    },
+    "w2-clubs": {
+      "title": "Choosing the clubs",
+      "text": "Luca must choose exactly one club from each row.\n\nRow 1: Art or Chess\nRow 2: Drama or Coding\nRow 3: Music or Sport\n\nThere are two extra rules:\n• If he chooses Chess, he must also choose Coding.\n• He cannot choose both Drama and Music."
     }
   },
   "questions": [
@@ -198,6 +222,110 @@
       "answer": 2,
       "skill": "Comparing every option and connecting both sides of a gap",
       "explanation": "The missing sentence must explain why the raincoat moves from the cupboard back into the bag. His sister’s reminder does that. A is a fact about raincoats but does not explain the change; B and D contradict what happens next."
+    },
+    {
+      "id": "M3",
+      "section": "w2-muffins",
+      "subject": "Maths",
+      "activity": "Maths · Week 2 refresh",
+      "paper": "Week 2 refresh",
+      "text": "How many boxes does she fill?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "18"
+      ],
+      "answer": 1,
+      "skill": "Organising a multi-step story problem",
+      "explanation": "First find the muffins: 4 × 6 = 24. Put aside 6: 24 − 6 = 18. Then pack groups of 3: 18 ÷ 3 = 6 boxes."
+    },
+    {
+      "id": "M4",
+      "section": "w2-cards",
+      "subject": "Maths",
+      "activity": "Maths · Week 2 refresh",
+      "paper": "Week 2 refresh",
+      "text": "How many cards are in each pack?",
+      "options": [
+        "21",
+        "22",
+        "23",
+        "24",
+        "88"
+      ],
+      "answer": 2,
+      "skill": "Division using familiar facts and partitioning",
+      "explanation": "Each pack has 23 cards. One method is to split 92 into 80 and 12: 80 ÷ 4 = 20 and 12 ÷ 4 = 3, so 20 + 3 = 23. Check: 4 × 23 = 92. Other correct methods work too."
+    },
+    {
+      "id": "E3",
+      "section": "w2-drummer",
+      "subject": "English",
+      "activity": "English · Week 2 refresh",
+      "paper": "Week 2 refresh",
+      "text": "Why does Sam ask hesitantly?",
+      "options": [
+        "He has forgotten the rhythm he practised.",
+        "He is worried about playing in front of other people.",
+        "He wants to leave without playing the drum.",
+        "He thinks the teacher has asked him to stop."
+      ],
+      "answer": 1,
+      "skill": "Inferring feelings from local text evidence",
+      "explanation": "Sam can play the rhythm. He lowers his hand when he notices others watching, then waits until the room is nearly empty before asking. These actions suggest worry about playing in front of people, rather than forgetting the rhythm or not wanting to play."
+    },
+    {
+      "id": "E4",
+      "section": "w2-window",
+      "subject": "English",
+      "activity": "English · Week 2 refresh",
+      "paper": "Week 2 refresh",
+      "text": "Which sentence best fits the gap?",
+      "options": [
+        "Many birds have feathers that help them blend into their surroundings.",
+        "The children moved the notebook to a different classroom.",
+        "Their teacher suggested approaching slowly and watching without calling out.",
+        "The children decided to shout more loudly whenever a bird arrived."
+      ],
+      "answer": 2,
+      "skill": "Comparing all options and linking both sides of a gap",
+      "explanation": "C responds to the rushing and shouting before the gap and explains why birds stay longer afterwards. A is about birds but does not explain the change. B moves the notebook without solving the problem. D would repeat the behaviour that frightened birds away."
+    },
+    {
+      "id": "T3",
+      "section": "w2-show",
+      "subject": "Thinking Skills",
+      "activity": "Thinking Skills · Week 2 refresh",
+      "paper": "Week 2 refresh",
+      "text": "How many performances are there altogether?",
+      "options": [
+        "14",
+        "16",
+        "17",
+        "18"
+      ],
+      "answer": 3,
+      "skill": "Inclusive date counting and additional events",
+      "explanation": "From Monday 3 March to Sunday 16 March is 14 days, including both dates. There are 14 evening shows. Wednesdays are 5 and 12 March, and Saturdays are 8 and 15 March: 4 afternoon shows. Total: 14 + 4 = 18."
+    },
+    {
+      "id": "T4",
+      "section": "w2-clubs",
+      "subject": "Thinking Skills",
+      "activity": "Thinking Skills · Week 2 refresh",
+      "paper": "Week 2 refresh",
+      "text": "Which selection follows all the rules?",
+      "options": [
+        "Chess, Drama and Sport",
+        "Art, Drama and Music",
+        "Chess, Coding and Music",
+        "Art, Coding and Drama"
+      ],
+      "answer": 2,
+      "skill": "Checking every constraint in a selection problem",
+      "explanation": "C chooses one club from each row. Chess is paired with Coding, and Drama is not chosen with Music. A breaks the Chess/Coding rule. B chooses Drama and Music together. D chooses two from Row 2 and none from Row 3."
     }
   ],
   "sets": [
@@ -239,6 +367,30 @@
       "ids": [
         "BE1",
         "BE2"
+      ]
+    },
+    {
+      "id": "review-week-2-maths",
+      "name": "Week 2 · Maths · Make a plan",
+      "ids": [
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "review-week-2-english",
+      "name": "Week 2 · English · Find the evidence",
+      "ids": [
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "id": "review-week-2-thinking",
+      "name": "Week 2 · Thinking · Count & check",
+      "ids": [
+        "T3",
+        "T4"
       ]
     }
   ]
