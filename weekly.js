@@ -41,7 +41,7 @@ function render(){
  const items=progress.weeks[week-1],trail=$('weekly-trail');trail.setAttribute('aria-label',progress.finished[week-1]+' of 6 weekly discoveries revealed');trail.replaceChildren(...items.map(item=>{const star=element('span',item.state==='completed'?'★':'☆','weekly-star'+(item.state==='completed'?' earned':''));star.setAttribute('aria-hidden','true');return star}));
  $('weekly-caption').textContent=progress.badges[week-1]?'You earned your '+P.badges[week-1][1]+' badge. Great effort!':'New questions and short practice both count. Take it one adventure at a time.';
  $('weekly-new').replaceChildren(...items.slice(0,3).map(card));$('weekly-refresh').replaceChildren(...items.slice(3).map(card));
- $('weekly-boost-note').hidden=week===1;
+ $('weekly-boost-note').hidden=!items.slice(3).some(item=>item.state==='planned');
  const extras=P.extras(localStorage,{review:root.WeeklyReviewProgress},week);$('weekly-extras-section').hidden=!extras.length;$('weekly-extras').replaceChildren(...extras.map(card));
  renderDiscoveries(progress);
  celebrate(progress,newlyDone);

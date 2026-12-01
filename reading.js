@@ -3,7 +3,7 @@
  const config=root.ReadingPracticeConfig||{},M=config.model||ReadingProgress,D=config.data||ReadingData,activity=config.activity||'English 1 · Reading',$=id=>document.getElementById(id),question=id=>D.questions.find(q=>q.id===id);
  const activityFor=id=>question(id)?.activity||config.activities?.[question(id)?.subject]||activity;
  let state=M.load(localStorage),current=null,index=0,review=false,lastTick=Date.now(),shownPassage=null;
- for(const q of D.questions)root.AdventureHistory?.register(activityFor(q.id),String(q.id),{prompt:q.text,options:q.options,correctIndex:q.answer,context:D.sections[q.section].title+'\n\n'+D.sections[q.section].text,skill:q.skill,subject:q.subject||'English',explanation:q.explanation,image:q.image||null,paper:config.paper||'English 1',paperQuestion:q.id});
+ for(const q of D.questions)root.AdventureHistory?.register(activityFor(q.id),String(q.id),{prompt:q.text,options:q.options,correctIndex:q.answer,context:D.sections[q.section].title+'\n\n'+D.sections[q.section].text,skill:q.skill,subject:q.subject||'English',explanation:q.explanation,image:q.image||null,paper:q.paper||config.paper||'English 1',paperQuestion:q.id});
  function save(){try{localStorage.setItem(M.KEY,JSON.stringify(state));root.dispatchEvent(new Event(config.changed||'reading-progress-changed'))}catch{$('reading-cloud').textContent='Could not save here. Keep this page open.'}}
  function view(name){for(const id of ['sets','practice','history'])$(id).hidden=id!==name;$('play').classList.toggle('active',name!=='history');$('work').classList.toggle('active',name==='history')}
  const setFor=row=>D.sets.find(s=>s.id===row.setId);
