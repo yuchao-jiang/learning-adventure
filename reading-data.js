@@ -533,7 +533,7 @@
       ]
     },
     {
-      "id": "english-1-week-3",
+      "id": "english-1-week-3", "checkMinutes": 0,
       "name": "English 1 · Week 3",
       "ids": [
         15,
@@ -550,7 +550,7 @@
       ]
     },
     {
-      "id": "english-1-week-4",
+      "id": "english-1-week-4", "checkMinutes": 0,
       "name": "English 1 · Week 4",
       "ids": [
         26,

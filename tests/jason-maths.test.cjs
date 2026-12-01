@@ -44,7 +44,7 @@ function setup(saved = {}, legacy = true) {
 test('missions have child-friendly labels and checking instructions', () => {
   assert.match(html, /Careful Thinker/);
   assert.doesNotMatch(html, /<option[^>]*>[^<]*Smart Explorer|Choose a maths mission/);
-  assert.match(source, /part.checkMinutes\|\|3/);
+  assert.match(source, /part.checkMinutes\?\?3/);
   assert.doesNotMatch(html, /Week 1 · Accuracy|Week 2 · Pacing/);
 });
 
@@ -246,3 +246,6 @@ test('Play has no earlier-practice launcher and old attempts stay in My work',()
  assert.equal(app.elements.get('attempt-list').children.length,1);
  assert.equal(app.elements.get('history-page').hidden,false);
 });
+
+test('new Maths Weeks 3/4 finish without checking and retain the completed attempt',()=>{for(const week of [3,4]){const app=setup({},false);app.run("choosePart('maths-1-week-"+week+"');startSession()");assert.equal(app.run('store.session.checkMinutes'),0);assert.match(app.elements.get('next').textContent,/Finish/);app.run('nextPhase()');assert.equal(app.run('store.session.phase'),'done');assert.equal(app.run('store.history.length'),1);assert.equal(app.run('store.archivedSessions.length'),0);assert.equal(app.run('AdventureMaths.normalize(store).session.checkMinutes'),0)}});
+test('Maths timer expiry finishes new Week 3 directly while old Week 3 retains checking',()=>{const a=setup({},false);a.run("choosePart('maths-1-week-3');startSession();store.session.deadline=Date.now()-1;tick()");assert.equal(a.run('store.session.phase'),'done');const b=setup({},false);b.run("choosePart('maths-1-week-3');startSession();delete store.session.checkMinutes;nextPhase()");assert.equal(b.run('store.session.phase'),'check');assert(b.run('store.session.deadline-Date.now()')>4*60000)});
