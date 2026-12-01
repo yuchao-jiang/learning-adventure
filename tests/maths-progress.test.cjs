@@ -74,11 +74,11 @@ test('two practice parts cover every new question once and recognize saved attem
 
 
 
-test('four weeks cover all 35 new questions exactly once and use five-minute checking',()=>{
+test('four weeks cover all 35 new questions exactly once with checking only in Weeks 1–2',()=>{
  const {parts}=require('../maths-progress.js');
  assert.deepEqual(parts.map(p=>p.ids.length),[9,9,8,9]);
  assert.deepEqual(parts.flatMap(p=>p.ids),Array.from({length:35},(_,i)=>21+i));
- assert(parts.every(p=>p.minutes===20&&p.checkMinutes===5));
+ assert(parts.every(p=>p.minutes===20));assert.deepEqual(parts.map(p=>p.checkMinutes),[5,5,0,0]);
 });
 test('new and historical question answers merge without loss in either direction',()=>{
  const old={session:attempt({phase:'done',answers:{0:2},first:{0:0}})};

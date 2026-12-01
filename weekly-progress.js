@@ -31,9 +31,9 @@ function read(storage,models){
  return summarize(Array.from({length:4},(_,index)=>{
  const w=index+1;
  const items=[
- {id:'maths-'+w,title:'🧮 Maths 1 · Week '+w,detail:counts.maths[index]+' questions · 20 minutes + 5 to check',state:mathsStatus(models.maths,storage,w),href:'./jason-maths.html?part=maths-1-week-'+w},
- {id:'english-'+w,title:'📖 English 1 · Week '+w,detail:counts.english[index]+' questions · 20 minutes + 5 to check',state:status(models.reading,storage,'english-1-week-'+w),href:'./jason-english.html?week='+w},
- {id:'thinking-'+w,title:'💡 '+thinkingNames[index],detail:counts.thinking[index]+' questions · 15 minutes + 5 to check',state:w===1?'completed':status(models.thinking,storage,'oc'+w),credited:w===1,href:w===1?'./jason-thinking.html?view=history':'./jason-thinking.html?week='+w}
+ {id:'maths-'+w,title:'🧮 Maths 1 · Week '+w,detail:counts.maths[index]+' questions · 20 minutes'+(w<=2?' + 5 to check':''),state:mathsStatus(models.maths,storage,w),href:'./jason-maths.html?part=maths-1-week-'+w},
+ {id:'english-'+w,title:'📖 English 1 · Week '+w,detail:counts.english[index]+' questions · 20 minutes'+(w<=2?' + 5 to check':''),state:status(models.reading,storage,'english-1-week-'+w),href:'./jason-english.html?week='+w},
+ {id:'thinking-'+w,title:'💡 '+thinkingNames[index],detail:counts.thinking[index]+' questions · 15 minutes'+(w<=2?' + 5 to check':''),state:w===1?'completed':status(models.thinking,storage,'oc'+w),credited:w===1,href:w===1?'./jason-thinking.html?view=history':'./jason-thinking.html?week='+w}
  ];
  for(let subject=0;subject<3;subject++){
  const set=reviewSets[index]?.[subject];
