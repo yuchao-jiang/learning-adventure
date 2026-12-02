@@ -60,6 +60,66 @@
     "w2-clubs": {
       "title": "Choosing the clubs",
       "text": "Luca must choose exactly one club from each row.\n\nRow 1: Art or Chess\nRow 2: Drama or Coding\nRow 3: Music or Sport\n\nThere are two extra rules:\n• If he chooses Chess, he must also choose Coding.\n• He cannot choose both Drama and Music."
+    },
+    "extra-week2-w2n1": {
+      "title": "Numbers with a 3",
+      "text": "Look at all the whole numbers from 1 to 80, including both ends."
+    },
+    "extra-week2-w2n2": {
+      "title": "The bead bags",
+      "text": "A bag contains some beads. There is at least one bead. The beads can be put into groups of 6 with none left over. They can also be put into groups of 8 with none left over."
+    },
+    "extra-week2-w2n3": {
+      "title": "Two activities",
+      "text": "There are 20 children. Ten children swim and eight cycle. Four of these children do BOTH swimming and cycling."
+    },
+    "extra-week2-w2s1": {
+      "title": "A row of cubes",
+      "text": "Five identical small cubes are joined face-to-face in one straight row. Each neighbouring pair shares one full square face. You can look at the row from every direction, including underneath."
+    },
+    "extra-week2-w2s2": {
+      "title": "The folded paper",
+      "text": "A square sheet of paper is folded in half by moving its LEFT edge onto its RIGHT edge. While it is folded, one small hole is punched through BOTH layers near the top-right corner, away from the fold. The paper is then opened flat."
+    },
+    "extra-week2-w2s3": {
+      "title": "A straight cut",
+      "text": "A square has corners A, B, C and D, going clockwise from the top-left. P is on the top edge between A and B. Q is on the left edge between A and D. Neither P nor Q is a corner. Make one straight cut from P to Q, cutting off the top-left corner."
+    },
+    "extra-week2-w2s4": {
+      "title": "The marked ruler",
+      "text": "A ruler has only four visible marks: 0 cm, 3 cm, 7 cm and 9 cm. A length must be drawn directly between TWO of those marks, without moving the ruler."
+    },
+    "extra-week2-w2v1": {
+      "title": "The school newsletter",
+      "text": "The editor of the school newsletter chose which articles to include and checked the writing before it was published."
+    },
+    "extra-week2-w2v2": {
+      "title": "Zoe’s story",
+      "text": "Zoe read the first draft of her story. She crossed out one sentence, added a better ending and wrote a new version."
+    },
+    "extra-week2-w2v3": {
+      "title": "The scratched book",
+      "text": "The book had one tiny scratch on its cover. Every page was clean and easy to read. The librarian called the damage minor."
+    },
+    "extra-week2-w2v4": {
+      "title": "The visitor report",
+      "text": "The report listed 24 visitors on Monday, 31 on Tuesday and 46 on Wednesday. Ben checked each figure against the visitor notebook."
+    },
+    "extra-week2-w2c1": {
+      "title": "The tiny windmill",
+      "text": "Leila suggested that one tiny windmill could power the whole school. Her classmates asked whether such a small machine could really make enough electricity. They wanted evidence before believing her."
+    },
+    "extra-week2-w2c2": {
+      "title": "Ava’s missing book",
+      "text": "Ava could not find her library book. She immediately said that her brother must have taken it, without checking her room or asking him. Later she found the book under her own bed. Mum said, “Try not to jump to conclusions.”"
+    },
+    "extra-week2-w2c3": {
+      "title": "Grandma’s invitation",
+      "text": "Leo had spent the afternoon writing an invitation for Grandma. Just before she arrived, a drop of ink made a large blot across the middle. When Grandma reached for the invitation, Leo pulled it back and covered the blot with his hand. “Could I write you another one?” he asked."
+    },
+    "extra-week2-w2t1": {
+      "title": "Daily reading time",
+      "text": "A teacher says, “Giving children daily reading time helps them learn new words.”"
     }
   },
   "questions": [
@@ -326,6 +386,260 @@
       "answer": 2,
       "skill": "Checking every constraint in a selection problem",
       "explanation": "C chooses one club from each row. Chess is paired with Coding, and Drama is not chosen with Music. A breaks the Chess/Coding rule. B chooses Drama and Music together. D chooses two from Row 2 and none from Row 3."
+    },
+    {
+      "id": "W2N1",
+      "section": "extra-week2-w2n1",
+      "subject": "Maths",
+      "activity": "Maths · Week 2 extra · Count and organise",
+      "paper": "Week 2 extra · Count and organise",
+      "text": "How many of these numbers contain the digit 3 at least once?",
+      "options": [
+        "8",
+        "10",
+        "17",
+        "18",
+        "20"
+      ],
+      "answer": 2,
+      "skill": "Systematic digit counting",
+      "explanation": "There are 8 numbers ending in 3: 3, 13, 23, 33, 43, 53, 63, 73. There are 10 numbers from 30 to 39. The number 33 is in both lists, so count it once: 8 + 10 − 1 = 17."
+    },
+    {
+      "id": "W2N2",
+      "section": "extra-week2-w2n2",
+      "subject": "Maths",
+      "activity": "Maths · Week 2 extra · Count and organise",
+      "paper": "Week 2 extra · Count and organise",
+      "text": "What is the smallest possible number of beads?",
+      "options": [
+        "12",
+        "14",
+        "24",
+        "48"
+      ],
+      "answer": 2,
+      "skill": "Divisibility and common multiples",
+      "explanation": "Multiples of 8 start 8, 16, 24. The first of these also divisible by 6 is 24. It makes four groups of 6 or three groups of 8. Forty-eight works, but is not the smallest."
+    },
+    {
+      "id": "W2N3",
+      "section": "extra-week2-w2n3",
+      "subject": "Maths",
+      "activity": "Maths · Week 2 extra · Count and organise",
+      "paper": "Week 2 extra · Count and organise",
+      "text": "How many children do at least one of these two activities?",
+      "options": [
+        "4",
+        "14",
+        "18",
+        "22"
+      ],
+      "answer": 1,
+      "skill": "Venn overlap and counting both groups once",
+      "explanation": "Adding 10 + 8 counts the 4 children in both groups twice. Subtract that extra count: 10 + 8 − 4 = 14. In a Venn diagram the 4 belong in the overlap, 6 swim only and 4 cycle only."
+    },
+    {
+      "id": "W2S1",
+      "section": "extra-week2-w2s1",
+      "subject": "Maths",
+      "activity": "Maths · Week 2 extra · Build and fold",
+      "paper": "Week 2 extra · Build and fold",
+      "text": "How many small square faces are on the outside?",
+      "options": [
+        "20",
+        "22",
+        "24",
+        "26"
+      ],
+      "answer": 1,
+      "skill": "Efficient exposed-face counting",
+      "explanation": "Five separate cubes have 5 × 6 = 30 faces. Four joins each hide 2 faces, so 30 − 4 × 2 = 22. Alternatively, the two end cubes expose 5 each and the three middle cubes expose 4 each: 5 + 5 + 12 = 22. Explain a method rather than only count one visible view."
+    },
+    {
+      "id": "W2S2",
+      "section": "extra-week2-w2s2",
+      "subject": "Maths",
+      "activity": "Maths · Week 2 extra · Build and fold",
+      "paper": "Week 2 extra · Build and fold",
+      "text": "What will the opened paper show?",
+      "options": [
+        "Two holes near the top, one on each side.",
+        "Two holes on the right, one near the top and one near the bottom.",
+        "Only one hole near the top-right corner.",
+        "Four holes, one near every corner."
+      ],
+      "answer": 0,
+      "skill": "Visualising one paper fold",
+      "explanation": "The fold is vertical. One punch passes through two layers, so unfolding gives two holes reflected across the vertical centre line, at the same height. Near the outer top-right of the folded paper becomes near the top-right and top-left of the open square. You can check the fold with a paper model after your first try."
+    },
+    {
+      "id": "W2S3",
+      "section": "extra-week2-w2s3",
+      "subject": "Maths",
+      "activity": "Maths · Week 2 extra · Cut and measure",
+      "paper": "Week 2 extra · Cut and measure",
+      "text": "Which two shapes are made?",
+      "options": [
+        "A triangle and a four-sided shape.",
+        "Two triangles.",
+        "A triangle and a five-sided shape.",
+        "Two four-sided shapes."
+      ],
+      "answer": 2,
+      "skill": "Generating shapes from a straight cut",
+      "explanation": "The corner piece has vertices A, P and Q: a triangle. The remaining piece has vertices P, B, C, D and Q: five sides. Draw the cut and trace each boundary.",
+      "image": "report-assets/week-2-extra-straight-cut.svg",
+      "imageAlt": "Square ABCD, with P on its top edge and Q on its left edge. A straight dashed cut joins P and Q, cutting off the top-left corner."
+    },
+    {
+      "id": "W2S4",
+      "section": "extra-week2-w2s4",
+      "subject": "Maths",
+      "activity": "Maths · Week 2 extra · Cut and measure",
+      "paper": "Week 2 extra · Cut and measure",
+      "text": "Which length CANNOT be drawn in this way?",
+      "options": [
+        "2 cm",
+        "4 cm",
+        "5 cm",
+        "6 cm"
+      ],
+      "answer": 2,
+      "skill": "Differences between available ruler marks",
+      "explanation": "The possible positive differences are 3−0=3, 7−0=7, 9−0=9, 7−3=4, 9−3=6 and 9−7=2. Five is not possible. List pairs systematically; the ruler does not have to start at zero."
+    },
+    {
+      "id": "W2V1",
+      "section": "extra-week2-w2v1",
+      "subject": "English",
+      "activity": "English · Week 2 extra · Words at work",
+      "paper": "Week 2 extra · Words at work",
+      "text": "What is the editor's job in this sentence?",
+      "options": [
+        "To read the newsletter after it arrives.",
+        "To select and check the writing for publication.",
+        "To deliver every copy to the school."
+      ],
+      "answer": 1,
+      "skill": "Editor in a publication context",
+      "explanation": "The actions chose and checked explain the role. An editor works on what will be published; a reader or delivery person has a different job."
+    },
+    {
+      "id": "W2V2",
+      "section": "extra-week2-w2v2",
+      "subject": "English",
+      "activity": "English · Week 2 extra · Words at work",
+      "paper": "Week 2 extra · Words at work",
+      "text": "What does draft mean here?",
+      "options": [
+        "An early version that can still be changed.",
+        "The final printed book that cannot be edited.",
+        "A cool movement of air through a room."
+      ],
+      "answer": 0,
+      "skill": "Draft as an early version",
+      "explanation": "She changes the writing and makes a new version. Here draft is an early version of writing, not the other meaning involving moving air."
+    },
+    {
+      "id": "W2V3",
+      "section": "extra-week2-w2v3",
+      "subject": "English",
+      "activity": "English · Week 2 extra · Words at work",
+      "paper": "Week 2 extra · Words at work",
+      "text": "Which meaning of minor fits this sentence?",
+      "options": [
+        "Hidden from everyone.",
+        "Very serious.",
+        "Small and not serious."
+      ],
+      "answer": 2,
+      "skill": "Minor as less serious",
+      "explanation": "The scratch is tiny and does not stop anyone reading the book. Those clues support small and not serious."
+    },
+    {
+      "id": "W2V4",
+      "section": "extra-week2-w2v4",
+      "subject": "English",
+      "activity": "English · Week 2 extra · Words at work",
+      "paper": "Week 2 extra · Words at work",
+      "text": "What does figure mean here?",
+      "options": [
+        "A drawing of a visitor.",
+        "A numerical amount.",
+        "The shape of a person's body."
+      ],
+      "answer": 1,
+      "skill": "Figure(s) as numerical data",
+      "explanation": "The figures being checked are 24, 31 and 46: recorded numbers. Figure has other meanings, so use the surrounding context."
+    },
+    {
+      "id": "W2C1",
+      "section": "extra-week2-w2c1",
+      "subject": "English",
+      "activity": "English · Week 2 extra · Meaning and clues",
+      "paper": "Week 2 extra · Meaning and clues",
+      "text": "Which word best describes her classmates' response?",
+      "options": [
+        "Relief",
+        "Regret",
+        "Scepticism",
+        "Enthusiasm"
+      ],
+      "answer": 2,
+      "skill": "Scepticism versus regret",
+      "explanation": "They are doubtful and want evidence: scepticism. Regret is wishing something in the past had been different. Relief is feeling less worried, and enthusiasm is eager interest. Look for the sentence that gives you the clue."
+    },
+    {
+      "id": "W2C2",
+      "section": "extra-week2-w2c2",
+      "subject": "English",
+      "activity": "English · Week 2 extra · Meaning and clues",
+      "paper": "Week 2 extra · Meaning and clues",
+      "text": "What does Mum mean?",
+      "options": [
+        "Do not decide what happened before you have enough evidence.",
+        "Never ask your brother a question.",
+        "Always look under your bed first.",
+        "Do not jump while holding a book."
+      ],
+      "answer": 0,
+      "skill": "Applying jump to conclusions",
+      "explanation": "Ava formed a judgement before checking the evidence. The expression is about deciding too quickly, not a physical jump or a rule about where to search."
+    },
+    {
+      "id": "W2C3",
+      "section": "extra-week2-w2c3",
+      "subject": "English",
+      "activity": "English · Week 2 extra · Meaning and clues",
+      "paper": "Week 2 extra · Meaning and clues",
+      "text": "Why does Leo pull the invitation back?",
+      "options": [
+        "He has forgotten who the invitation is for.",
+        "He does not want Grandma to visit.",
+        "He is worried about showing her the messy mark.",
+        "He thinks Grandma has already read it."
+      ],
+      "answer": 2,
+      "skill": "Inferring feelings from immediate actions",
+      "explanation": "The blot appears immediately before he covers it and offers to write another invitation. These actions support concern about its appearance. No fixed personality label is needed; cite the local clues."
+    },
+    {
+      "id": "W2T1",
+      "section": "extra-week2-w2t1",
+      "subject": "Thinking Skills",
+      "activity": "Thinking Skills · Week 2 extra · Pick the strongest reason",
+      "paper": "Week 2 extra · Pick the strongest reason",
+      "text": "Which statement, if true, best supports the teacher's claim?",
+      "options": [
+        "Some storybooks have brightly coloured covers.",
+        "Many towns have public libraries.",
+        "Children given daily reading time learned more new words than a similar group without that extra reading time.",
+        "Some children enjoy playing football after school."
+      ],
+      "answer": 2,
+      "skill": "Selecting evidence that directly supports a claim",
+      "explanation": "C directly connects the proposed action, daily reading time, with the claimed benefit, learning new words, using a relevant comparison. The other facts may be true but do not directly support that claim."
     }
   ],
   "sets": [
@@ -392,6 +706,63 @@
         "T3",
         "T4"
       ]
+    },
+    {
+      "id": "extra-week-2-maths-count",
+      "name": "Week 2 extra · Count and organise",
+      "ids": [
+        "W2N1",
+        "W2N2",
+        "W2N3"
+      ],
+      "practiceNote": "About 5–10 minutes · No timer"
+    },
+    {
+      "id": "extra-week-2-maths-build",
+      "name": "Week 2 extra · Build and fold",
+      "ids": [
+        "W2S1",
+        "W2S2"
+      ],
+      "practiceNote": "About 5–10 minutes · No timer"
+    },
+    {
+      "id": "extra-week-2-maths-cut",
+      "name": "Week 2 extra · Cut and measure",
+      "ids": [
+        "W2S3",
+        "W2S4"
+      ],
+      "practiceNote": "About 5–10 minutes · No timer"
+    },
+    {
+      "id": "extra-week-2-english-words",
+      "name": "Week 2 extra · Words at work",
+      "ids": [
+        "W2V1",
+        "W2V2",
+        "W2V3",
+        "W2V4"
+      ],
+      "practiceNote": "About 5–10 minutes · No timer"
+    },
+    {
+      "id": "extra-week-2-english-clues",
+      "name": "Week 2 extra · Meaning and clues",
+      "ids": [
+        "W2C1",
+        "W2C2",
+        "W2C3"
+      ],
+      "practiceNote": "About 5–10 minutes · No timer"
+    },
+    {
+      "id": "extra-week-2-thinking-reasons",
+      "name": "Week 2 extra · Pick the strongest reason",
+      "ids": [
+        "W2T1"
+      ],
+      "practiceNote": "A few minutes · No timer"
     }
   ]
 };root.WeeklyReviewData=data;if(typeof module!=="undefined")module.exports=data;})(globalThis);
