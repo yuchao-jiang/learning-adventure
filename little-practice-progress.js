@@ -1,0 +1,7 @@
+(function(root){'use strict';const base=root.GardenProgress||(typeof require==='function'?require('./garden-progress.js'):null),KEY='emily-little-practice-v1',event='little-practice-restored',inner=base.create(KEY,event);
+function drafts(v){return Object.fromEntries(Object.entries(v?.drafts||{}).filter(([,d])=>d&&Number.isFinite(d.at)&&Array.isArray(d.value)&&d.value.length<=4&&d.value.every(n=>Number.isInteger(n)&&n>=-1&&n<=24)))}
+function normalize(v){return {...inner.normalize(v),drafts:drafts(v)}}
+function merge(a,b){const x=drafts(a),y=drafts(b),out={};for(const k of new Set([...Object.keys(x),...Object.keys(y)]))out[k]=!x[k]?y[k]:!y[k]?x[k]:x[k].at>=y[k].at?x[k]:y[k];const merged=inner.merge(a,b);for(const id of Object.keys(merged.solved)){if(!merged.solved[id])continue;const winner=a?.solved?.[id]&&b?.solved?.[id]?((a.answerAt?.[id]||0)>=(b.answerAt?.[id]||0)?a:b):a?.solved?.[id]?a:b;if(winner){merged.answers[id]=winner.answers?.[id];merged.answerAt[id]=winner.answerAt?.[id]||winner.updatedAt||0;if(winner.drafts?.[id])out[id]=winner.drafts[id]}}return {...merged,drafts:out}}
+function load(storage){try{return normalize(JSON.parse(storage.getItem(KEY)||'null'))}catch{return normalize(null)}}
+function restore(storage,raw){try{const v=JSON.parse(raw);if(v?.version!==1)return;storage.setItem(KEY,JSON.stringify(merge(load(storage),v)));root.dispatchEvent?.(new Event(event))}catch{}}
+const api={KEY,normalize,merge,load,restore};root.LittlePracticeProgress=api;if(typeof module!=='undefined')module.exports=api;})(globalThis);
