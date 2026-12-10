@@ -44,7 +44,15 @@ function read(storage,models){
 }
 const extraSets={1:[{id:'extra-week-1-maths',title:'🧮 Make a plan',count:2},{id:'extra-week-1-english',title:'📖 Look for clues',count:2}],2:[
 {"id": "extra-week-2-maths-count", "title": "🧮 Count and organise", "count": 3},{"id": "extra-week-2-maths-build", "title": "🧊 Build and fold", "count": 2},{"id": "extra-week-2-maths-cut", "title": "✂️ Cut and measure", "count": 2},{"id": "extra-week-2-english-words", "title": "📖 Words at work", "count": 4},{"id": "extra-week-2-english-clues", "title": "🔎 Meaning and clues", "count": 3},{"id": "extra-week-2-thinking-reasons", "title": "💡 Pick the strongest reason", "count": 1}
+],3:[
+{id:'targeted-week-3-1',title:'🧮 Both, either and neither',count:4,href:'./jason-revisit.html?set=targeted-week-3-1'},
+{id:'targeted-week-3-2',title:'🧊 Faces you can touch',count:3,href:'./jason-revisit.html?set=targeted-week-3-2'},
+{id:'targeted-week-3-3',title:'📖 What does figure mean?',count:3,href:'./jason-revisit.html?set=targeted-week-3-3'},
+{id:'targeted-week-3-4',title:'🔎 Read the rule, keep the facts',count:4,href:'./jason-revisit.html?set=targeted-week-3-4'},
+{id:'targeted-week-3-5',title:'💡 Find a way into the code',count:2,href:'./jason-revisit.html?set=targeted-week-3-5'},
+{id:'targeted-week-3-6',title:'🧮 Small maths checks',count:6,href:'./jason-revisit.html?set=targeted-week-3-6'},
+{id:'targeted-week-3-7',title:'🌱 Save for another day',count:4,href:'./jason-revisit.html?set=targeted-week-3-7'}
 ]};
-function extras(storage,models,week){return (extraSets[week]||[]).map(item=>({...item,optional:true,detail:item.count+' '+(item.count===1?'question · A few minutes':'questions · About 5–10 minutes')+' · No timer',state:status(models.review,storage,item.id),href:'./jason-review.html?set='+item.id}))}
+function extras(storage,models,week){return (extraSets[week]||[]).map(item=>({...item,optional:true,detail:item.count+' '+(item.count===1?'question · A few minutes':'questions · About 5–10 minutes')+' · No timer',state:status(models.review,storage,item.id),href:item.href||'./jason-review.html?set='+item.id}))}
 const api={badges,read,summarize,extras};root.WeeklyProgress=api;if(typeof module!=='undefined')module.exports=api;
 })(globalThis);

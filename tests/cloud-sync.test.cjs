@@ -83,6 +83,29 @@ test('cancelling unlock never reads or writes cloud progress', async () => {
  assert.equal(await app.window.adventureCloudSave(), false);
  assert.equal(app.requests.length, 0);
 });
+test('a new locked Jason device shows a recovery action outside collapsed parent settings',async()=>{
+ const app=await setup('jason',{}, {},{locked:true});
+ await waitSync();
+ const action=app.document.getElementById('restore-cloud-progress');
+ assert.equal(action.hidden,false);
+ assert.equal(action.textContent,'Connect saved progress');
+ assert.equal(app.requests.length,0);
+ await app.window.adventureCloudLoad();
+ await waitSync();
+ assert.equal(action.hidden,true);
+});
+test('a fresh device restores all three weeks from private cloud without losing local attempts',async()=>{
+ const Maths=require('../maths-progress.js'),Reading=require('../reading-progress.js'),Thinking=require('../thinking-progress.js'),Review=require('../weekly-review-progress.js'),Weekly=require('../weekly-progress.js');
+ const row=(id,setId)=>({id,setId,phase:'done',ids:['q'],answers:{q:{initial:0,value:0,at:1}},flags:{},time:{},startedAt:1,updatedAt:2,finishedAt:2});
+ const state=(prefix,ids)=>JSON.stringify({version:1,attempts:Object.fromEntries(ids.map((set,i)=>[prefix+i,row(prefix+i,set)]))});
+ const sessions=[1,2,3].map(w=>({id:'maths-'+w,ids:Maths.parts.find(p=>p.id==='maths-1-week-'+w).ids,week:1,phase:'done',answers:{},first:{},flagged:{},startedAt:w,updatedAt:w+1,deadline:10}));
+ const app=await setup('jason',{[Review.KEY]:state('local',['extra-week-1-maths'])},{answers:'{}',maths:JSON.stringify({session:sessions[2],archivedSessions:sessions.slice(0,2),history:[]}),readingPaper1:state('english',['english-1-week-1','english-1-week-2','english-1-week-3']),thinking:state('thinking',['oc1','oc2','oc3']),weeklyReview:state('review',['review-maths','review-english','review-thinking','review-week-2-maths','review-week-2-english','review-week-2-thinking'])},{weekly:true,englishPage:true,liveRemote:true});
+ await waitSync();
+ const progress=Weekly.read(app.localStorage,{maths:Maths,reading:Reading,thinking:Thinking,review:Review});
+ assert.deepEqual(progress.finished,[6,6,3,0]);
+ assert(Review.load(app.localStorage).attempts.local0);
+ assert.equal(Object.keys(Thinking.load(app.localStorage).attempts).length,3);
+});
 test('legacy public endpoints are refused and cannot receive a new save', async () => {
  const app = await setup('jason', {}, { answers: '{}', notes: {} }, { legacy: true });
  assert.equal(await app.window.adventureCloudSave(), false);
