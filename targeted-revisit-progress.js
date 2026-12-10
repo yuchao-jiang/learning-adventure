@@ -1,0 +1,8 @@
+(function(root){'use strict';const base=root.WeeklyReviewProgress||(typeof require==='function'?require('./weekly-review-progress.js'):null);
+const clone=v=>JSON.parse(JSON.stringify(v));
+function draft(row,id,value,now=Date.now()){if(row.phase==='done')return;row.drafts||={};row.drafts[id]={value:String(value),at:now};row.updatedAt=now}
+function submit(row,id,now=Date.now()){if(row.phase==='done')return null;const value=row.drafts?.[id]?.value?.trim();if(!value)return null;const old=row.answers[id];row.answers[id]={value,at:now,initial:old?.initial??value,initialAt:old?.initialAt??now};row.updatedAt=now;return row.answers[id]}
+function reveal(row,id,now=Date.now()){if(row.phase==='done')return;row.revealed||={};row.revealed[id]=true;row.updatedAt=now}
+function support(row,id,now=Date.now()){if(row.phase==='done')return;row.supportShown||={};row.supportShown[id]=true;row.updatedAt=now}
+function merge(left,right){const out=base.merge(left,right),a=base.normalize(left),b=base.normalize(right);for(const [id,row] of Object.entries(out.attempts)){if(!row.setId?.startsWith('targeted-week-3-'))continue;const x=a.attempts[id],y=b.attempts[id];row.drafts={};for(const key of new Set([...Object.keys(x?.drafts||{}),...Object.keys(y?.drafts||{})])){const u=x?.drafts?.[key],v=y?.drafts?.[key];row.drafts[key]=clone(!u?v:!v?u:u.at>=v.at?u:v)}row.revealed={...x?.revealed,...y?.revealed};row.supportShown={...x?.supportShown,...y?.supportShown}}return out}
+const api={...base,merge,draft,submit,reveal,support};root.TargetedRevisitProgress=api;if(typeof module!=='undefined')module.exports=api;})(globalThis);
