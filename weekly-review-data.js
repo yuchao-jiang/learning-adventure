@@ -120,6 +120,66 @@
     "extra-week2-w2t1": {
       "title": "Daily reading time",
       "text": "A teacher says, “Giving children daily reading time helps them learn new words.”"
+    },
+    "week4reading": {
+      "title": "The first draft",
+      "text": "Zoe held the first draft of the school newsletter against her chest. She had spent most of Saturday on it. When Gabby asked to look, Zoe placed it on the table but kept one hand over a corner.\n\nGabby pointed to two figures, 24 and 36, beside Zoe’s sketch of the school pond. “These are useful,” she said, “but readers need to know what they count.”\n\n“They’re the visitors on Monday and Tuesday,” Zoe replied. She glanced towards the wastepaper basket.\n\n“Then let’s give the table a heading,” Gabby said. “And keep your sketch. It helps readers picture the place.”\n\nZoe loosened her grip. Together they added a heading and moved the numbers into neat rows. The newsletter still looked like Zoe’s work, but it was easier to follow.\n\nBefore starting a fresh copy, Zoe folded the first draft and slipped it into her folder. She left the wastepaper basket empty."
+    },
+    "week4-w4m1": {
+      "title": "Maths · W4M1",
+      "text": "Choose the best answer."
+    },
+    "week4-w4m2": {
+      "title": "Maths · W4M2",
+      "text": "Choose the best answer."
+    },
+    "week4-w4m3": {
+      "title": "Maths · W4M3",
+      "text": "Choose the best answer."
+    },
+    "week4-w4m4": {
+      "title": "Maths · W4M4",
+      "text": "Choose the best answer."
+    },
+    "week4-w4m5": {
+      "title": "Maths · W4M5",
+      "text": "Choose the best answer."
+    },
+    "week4-w4m6": {
+      "title": "Maths · W4M6",
+      "text": "Choose the best answer."
+    },
+    "week4-w4m7": {
+      "title": "Maths · W4M7",
+      "text": "Choose the best answer."
+    },
+    "week4-w4m8": {
+      "title": "Maths · W4M8",
+      "text": "Choose the best answer."
+    },
+    "week4-w4t1": {
+      "title": "Thinking Skills · W4T1",
+      "text": "Choose the best answer."
+    },
+    "week4-w4t2": {
+      "title": "Thinking Skills · W4T2",
+      "text": "Choose the best answer."
+    },
+    "week4-w4t3": {
+      "title": "Thinking Skills · W4T3",
+      "text": "Choose the best answer."
+    },
+    "week4-w4t4": {
+      "title": "Thinking Skills · W4T4",
+      "text": "Choose the best answer."
+    },
+    "week4-w4t5": {
+      "title": "Thinking Skills · W4T5",
+      "text": "Choose the best answer."
+    },
+    "week4-w4t6": {
+      "title": "Thinking Skills · W4T6",
+      "text": "Choose the best answer."
     }
   },
   "questions": [
@@ -640,6 +700,322 @@
       "answer": 2,
       "skill": "Selecting evidence that directly supports a claim",
       "explanation": "C directly connects the proposed action, daily reading time, with the claimed benefit, learning new words, using a relevant comparison. The other facts may be true but do not directly support that claim."
+    },
+    {
+      "id": "W4M1",
+      "subject": "Maths",
+      "text": "Six identical cubes are joined face-to-face in one straight row. How many small square faces are on the outside of the joined shape, including underneath?",
+      "options": [
+        "20",
+        "22",
+        "24",
+        "26",
+        "36"
+      ],
+      "answer": 3,
+      "explanation": "Six cubes have 36 faces. Five joins hide two faces each: 36 − 10 = 26.",
+      "skill": "Exposed faces",
+      "section": "week4-w4m1",
+      "activity": "Maths · Week 4 revisit",
+      "paper": "Week 4 revisit"
+    },
+    {
+      "id": "W4M2",
+      "subject": "Maths",
+      "text": "Four identical cubes are arranged in a straight row. The same cubes are then rearranged into a flat 2 by 2 square, one cube high. Neighbouring cubes share a full face. How many FEWER small square faces are outside the second shape, including underneath?",
+      "options": [
+        "0",
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "The row has three joins: 24 − 6 = 18 faces. The square has four joins: 24 − 8 = 16. The difference is 2.",
+      "skill": "Shared faces",
+      "section": "week4-w4m2",
+      "activity": "Maths · Week 4 revisit",
+      "paper": "Week 4 revisit"
+    },
+    {
+      "id": "W4M3",
+      "subject": "Maths",
+      "text": "Three identical squares are joined edge-to-edge in one straight row. Their total area is 75 cm². What is the perimeter of the whole shape?",
+      "options": [
+        "40 cm",
+        "50 cm",
+        "60 cm",
+        "70 cm",
+        "75 cm"
+      ],
+      "answer": 0,
+      "explanation": "Each square has area 25 cm², so its side is 5 cm. The row is 15 cm by 5 cm; perimeter 2 × (15 + 5) = 40 cm.",
+      "skill": "Area to perimeter",
+      "section": "week4-w4m3",
+      "activity": "Maths · Week 4 revisit",
+      "paper": "Week 4 revisit"
+    },
+    {
+      "id": "W4M4",
+      "subject": "Maths",
+      "text": "The three separate drawings below use only horizontal and vertical lines. How many right angles are there at their meeting points altogether?\n\n```txt\n  │       │       │\n──┴──   ──┼──     └──\n          │\n```",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "The T has two right angles, the cross has four and the L has one: 2 + 4 + 1 = 7.",
+      "skill": "Systematic right-angle counting",
+      "section": "week4-w4m4",
+      "activity": "Maths · Week 4 revisit",
+      "paper": "Week 4 revisit",
+      "image": "report-assets/week-4-right-angles.svg",
+      "imageAlt": "Three separate junctions made of horizontal and vertical lines: a T with an upward stem, a full cross, and an L. Count the right angles at their meeting points."
+    },
+    {
+      "id": "W4M5",
+      "subject": "Maths",
+      "text": "A 200 mL bottle of juice costs $3. For every three bottles bought together, only two are charged. Any leftover bottles cost the usual price. What is the lowest cost of buying at least 1.6 litres?",
+      "options": [
+        "$12",
+        "$15",
+        "$16",
+        "$17",
+        "$18"
+      ],
+      "answer": 4,
+      "explanation": "1.6 litres needs at least 8 bottles. Eight bottles cost $6 + $6 + $6 = $18 (two offer groups and two leftovers); nine also cost $18. Seven bottles do not supply enough juice, and more than nine cannot cost less.",
+      "skill": "Capacity and special offers",
+      "section": "week4-w4m5",
+      "activity": "Maths · Week 4 revisit",
+      "paper": "Week 4 revisit"
+    },
+    {
+      "id": "W4M6",
+      "subject": "Maths",
+      "text": "There are 108 picture cards. They are shared equally between four packs, with none left over. How many cards are in each pack?",
+      "options": [
+        "24",
+        "26",
+        "27",
+        "28",
+        "32"
+      ],
+      "answer": 2,
+      "explanation": "108 = 80 + 28. Dividing each part by 4 gives 20 + 7 = 27. Other correct methods work too.",
+      "skill": "Division using familiar facts",
+      "section": "week4-w4m6",
+      "activity": "Maths · Week 4 revisit",
+      "paper": "Week 4 revisit"
+    },
+    {
+      "id": "W4M7",
+      "subject": "Maths",
+      "text": "How many whole numbers from 1 to 85, including both ends, contain the digit 4 at least once?",
+      "options": [
+        "18",
+        "19",
+        "20",
+        "21",
+        "22"
+      ],
+      "answer": 0,
+      "explanation": "There are nine numbers ending in 4 and ten from 40 to 49. The number 44 is in both lists: 9 + 10 − 1 = 18.",
+      "skill": "Digit counting without double counts",
+      "section": "week4-w4m7",
+      "activity": "Maths · Week 4 revisit",
+      "paper": "Week 4 revisit"
+    },
+    {
+      "id": "W4M8",
+      "subject": "Maths",
+      "text": "In a class of 30 children, 15 swim, 12 cycle and 5 do both. How many children do NEITHER activity?",
+      "options": [
+        "5",
+        "8",
+        "10",
+        "17",
+        "22"
+      ],
+      "answer": 1,
+      "explanation": "At least one activity: 15 + 12 − 5 = 22. Neither: 30 − 22 = 8.",
+      "skill": "Both / at least one / neither",
+      "section": "week4-w4m8",
+      "activity": "Maths · Week 4 revisit",
+      "paper": "Week 4 revisit"
+    },
+    {
+      "id": "W4E1",
+      "subject": "English",
+      "text": "In the second paragraph, the word figures refers to",
+      "options": [
+        "the people visiting the pond.",
+        "the numerical visitor counts.",
+        "the shapes in Zoe’s sketch.",
+        "the pages of the newsletter."
+      ],
+      "answer": 1,
+      "explanation": "The figures are 24 and 36, which Zoe explains are visitor counts for two days.",
+      "skill": "Figure in context",
+      "section": "week4reading",
+      "activity": "English · Week 4 revisit",
+      "paper": "Week 4 revisit"
+    },
+    {
+      "id": "W4E2",
+      "subject": "English",
+      "text": "In Gabby’s words, ‘These are useful’, what does These refer to?",
+      "options": [
+        "the two numbers beside the sketch.",
+        "the heading and the table.",
+        "the visitors on Saturday.",
+        "the neat rows in the new copy."
+      ],
+      "answer": 0,
+      "explanation": "These follows Gabby pointing at 24 and 36. The heading and neat rows are added later.",
+      "skill": "Tracking reference",
+      "section": "week4reading",
+      "activity": "English · Week 4 revisit",
+      "paper": "Week 4 revisit"
+    },
+    {
+      "id": "W4E3",
+      "subject": "English",
+      "text": "Zoe loosens her grip mainly because she",
+      "options": [
+        "has decided to throw the newsletter away.",
+        "has finished making the fresh copy.",
+        "feels less worried about Gabby’s reaction.",
+        "wants Gabby to do all the work instead."
+      ],
+      "answer": 2,
+      "explanation": "Gabby gives a manageable suggestion and values Zoe’s sketch. Zoe relaxes and they work together; she does not abandon the newsletter.",
+      "skill": "Emotion from local evidence",
+      "section": "week4reading",
+      "activity": "English · Week 4 revisit",
+      "paper": "Week 4 revisit"
+    },
+    {
+      "id": "W4E4",
+      "subject": "English",
+      "text": "What does Zoe’s action in the final paragraph most strongly suggest?",
+      "options": [
+        "She believes every part of the draft was already perfect.",
+        "She plans to publish the draft without changes.",
+        "She wants to hide the draft from Gabby.",
+        "She values the draft even though it needed improvement."
+      ],
+      "answer": 3,
+      "explanation": "She keeps the draft rather than throwing it away, after using it to improve the newsletter. Nothing says it was perfect or will be published unchanged.",
+      "skill": "Inference supported by actions",
+      "section": "week4reading",
+      "activity": "English · Week 4 revisit",
+      "paper": "Week 4 revisit"
+    },
+    {
+      "id": "W4T1",
+      "subject": "Thinking Skills",
+      "text": "In a code, each letter has a fixed number value. The score of a word is the SUM of its letter values. AA scores 6, AB scores 9 and BC scores 10. What does BCA score?",
+      "options": [
+        "10",
+        "12",
+        "13",
+        "15"
+      ],
+      "answer": 2,
+      "explanation": "A = 3; B = 6; C = 4. BCA scores 6 + 4 + 3 = 13.",
+      "skill": "Letter-code procedures",
+      "section": "week4-w4t1",
+      "activity": "Thinking Skills · Week 4 revisit",
+      "paper": "Week 4 revisit"
+    },
+    {
+      "id": "W4T2",
+      "subject": "Thinking Skills",
+      "text": "In a DIFFERENT code, word scores are again found by adding fixed letter values. XY scores 8, YY scores 10 and YZ scores 12. What does XZZ score?",
+      "options": [
+        "17",
+        "15",
+        "18",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "Y = 5, X = 3 and Z = 7. XZZ = 3 + 7 + 7 = 17.",
+      "skill": "Transferring a code procedure",
+      "section": "week4-w4t2",
+      "activity": "Thinking Skills · Week 4 revisit",
+      "paper": "Week 4 revisit"
+    },
+    {
+      "id": "W4T3",
+      "subject": "Thinking Skills",
+      "text": "A notebook is needed at every Drama or Music session. The timetable is Monday: Drama; Tuesday: Music; Wednesday: Drama; Thursday: Music; Friday: Art; Saturday: Drama. Wednesday’s session is cancelled. How many sessions still need a notebook?",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "Monday, Tuesday, Thursday and Saturday: four sessions. Drama and Music name types of session, not just two individual lessons.",
+      "skill": "Scope of a rule",
+      "section": "week4-w4t3",
+      "activity": "Thinking Skills · Week 4 revisit",
+      "paper": "Week 4 revisit"
+    },
+    {
+      "id": "W4T4",
+      "subject": "Thinking Skills",
+      "text": "Four children sit one on each side of a square table. Leo sits opposite Maya. Nia sits next to Maya. Which statement MUST be true?",
+      "options": [
+        "Nia sits opposite Maya.",
+        "Leo sits next to Nia.",
+        "Maya is closest to the edge of the table.",
+        "Nia is on Maya’s left."
+      ],
+      "answer": 1,
+      "explanation": "The two seats next to Maya are also next to Leo, who is opposite her. Nia could be on either side. No edge distances are given.",
+      "skill": "Necessary conclusions versus assumptions",
+      "section": "week4-w4t4",
+      "activity": "Thinking Skills · Week 4 revisit",
+      "paper": "Week 4 revisit"
+    },
+    {
+      "id": "W4T5",
+      "subject": "Thinking Skills",
+      "text": "A teacher claims that encouraging refillable water bottles reduces the number of disposable bottles thrown away at school. Which finding, if true, BEST supports the claim?",
+      "options": [
+        "Refillable bottles come in many colours.",
+        "Some pupils prefer drinking water to juice.",
+        "Some refillable bottles cost more than disposable ones.",
+        "Schools using the scheme threw away fewer disposable bottles per pupil than otherwise similar schools without it."
+      ],
+      "answer": 3,
+      "explanation": "D directly relates the scheme to the claimed reduction, with a relevant comparison. The other facts do not show that reduction.",
+      "skill": "Direct support for a claim",
+      "section": "week4-w4t5",
+      "activity": "Thinking Skills · Week 4 revisit",
+      "paper": "Week 4 revisit"
+    },
+    {
+      "id": "W4T6",
+      "subject": "Thinking Skills",
+      "text": "At each lunchtime a parcel is passed to the next person in this repeating order: Zoe → Gabby → Taylor → Zoe. Zoe has the parcel on Monday morning, and the first pass happens at lunchtime on Monday. Who has it immediately after lunchtime on Thursday?",
+      "options": [
+        "Zoe",
+        "Gabby",
+        "Taylor",
+        "There is not enough information."
+      ],
+      "answer": 1,
+      "explanation": "Monday: Gabby; Tuesday: Taylor; Wednesday: Zoe; Thursday: Gabby. Trace the passes rather than just count people.",
+      "skill": "Tracing a sequence",
+      "section": "week4-w4t6",
+      "activity": "Thinking Skills · Week 4 revisit",
+      "paper": "Week 4 revisit"
     }
   ],
   "sets": [
@@ -763,6 +1139,48 @@
         "W2T1"
       ],
       "practiceNote": "A few minutes · No timer"
+    },
+    {
+      "id": "review-week-4-maths",
+      "name": "Week 4 · Maths · OC-style revisit",
+      "ids": [
+        "W4M1",
+        "W4M2",
+        "W4M3",
+        "W4M4",
+        "W4M5",
+        "W4M6",
+        "W4M7",
+        "W4M8"
+      ],
+      "checkMinutes": 0,
+      "practiceNote": "No timer · OC-style questions"
+    },
+    {
+      "id": "review-week-4-english",
+      "name": "Week 4 · English · OC-style revisit",
+      "ids": [
+        "W4E1",
+        "W4E2",
+        "W4E3",
+        "W4E4"
+      ],
+      "checkMinutes": 0,
+      "practiceNote": "No timer · OC-style questions"
+    },
+    {
+      "id": "review-week-4-thinking",
+      "name": "Week 4 · Thinking Skills · OC-style revisit",
+      "ids": [
+        "W4T1",
+        "W4T2",
+        "W4T3",
+        "W4T4",
+        "W4T5",
+        "W4T6"
+      ],
+      "checkMinutes": 0,
+      "practiceNote": "No timer · OC-style questions"
     }
   ]
-};root.WeeklyReviewData=data;if(typeof module!=="undefined")module.exports=data;})(globalThis);
+};root.WeeklyReviewData=data;if(typeof module!=='undefined')module.exports=data;})(globalThis);
