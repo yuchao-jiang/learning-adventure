@@ -12,7 +12,11 @@ const reviewSets=[[
  {id:'review-week-2-maths',title:'🧮 Make a plan'},
  {id:'review-week-2-english',title:'📖 Find the evidence'},
  {id:'review-week-2-thinking',title:'💡 Count & check'}
-],null,null];
+],[
+ {id:'targeted-week-3-1',title:'🧮 Both, either and neither',count:4,href:'./jason-revisit.html?set=targeted-week-3-1'},
+ {id:'targeted-week-3-3',title:'📖 What does figure mean?',count:3,href:'./jason-revisit.html?set=targeted-week-3-3'},
+ {id:'targeted-week-3-4',title:'💡 Read the rule, keep the facts',count:4,href:'./jason-revisit.html?set=targeted-week-3-4'}
+],null];
 function status(model,storage,setId){
  try{const rows=Object.values(model.load(storage).attempts).filter(a=>a.setId===setId);
  return rows.some(a=>a.phase==='done')?'completed':rows.length?'in-progress':'ready';
@@ -37,7 +41,7 @@ function read(storage,models){
  ];
  for(let subject=0;subject<3;subject++){
  const set=reviewSets[index]?.[subject];
- items.push(set?{...set,id:'boost-'+w+'-'+subject,detail:'2 fresh questions · about 5–10 minutes · No timer',state:status(models.review,storage,set.id),href:'./jason-review.html?set='+set.id}:{id:'boost-'+w+'-'+subject,title:['🧮 Maths skill boost','📖 English skill boost','💡 Thinking skill boost'][subject],detail:'Chosen after reviewing your work',state:'planned'});
+ items.push(set?{...set,id:'boost-'+w+'-'+subject,detail:(set.count||2)+' fresh questions · about 5–10 minutes · No timer',state:status(models.review,storage,set.id),href:set.href||'./jason-review.html?set='+set.id}:{id:'boost-'+w+'-'+subject,title:['🧮 Maths skill boost','📖 English skill boost','💡 Thinking skill boost'][subject],detail:'Chosen after reviewing your work',state:'planned'});
  }
  return items;
  }));
@@ -45,10 +49,7 @@ function read(storage,models){
 const extraSets={1:[{id:'extra-week-1-maths',title:'🧮 Make a plan',count:2},{id:'extra-week-1-english',title:'📖 Look for clues',count:2}],2:[
 {"id": "extra-week-2-maths-count", "title": "🧮 Count and organise", "count": 3},{"id": "extra-week-2-maths-build", "title": "🧊 Build and fold", "count": 2},{"id": "extra-week-2-maths-cut", "title": "✂️ Cut and measure", "count": 2},{"id": "extra-week-2-english-words", "title": "📖 Words at work", "count": 4},{"id": "extra-week-2-english-clues", "title": "🔎 Meaning and clues", "count": 3},{"id": "extra-week-2-thinking-reasons", "title": "💡 Pick the strongest reason", "count": 1}
 ],3:[
-{id:'targeted-week-3-1',title:'🧮 Both, either and neither',count:4,href:'./jason-revisit.html?set=targeted-week-3-1'},
 {id:'targeted-week-3-2',title:'🧊 Faces you can touch',count:3,href:'./jason-revisit.html?set=targeted-week-3-2'},
-{id:'targeted-week-3-3',title:'📖 What does figure mean?',count:3,href:'./jason-revisit.html?set=targeted-week-3-3'},
-{id:'targeted-week-3-4',title:'🔎 Read the rule, keep the facts',count:4,href:'./jason-revisit.html?set=targeted-week-3-4'},
 {id:'targeted-week-3-5',title:'💡 Find a way into the code',count:2,href:'./jason-revisit.html?set=targeted-week-3-5'},
 {id:'targeted-week-3-6',title:'🧮 Small maths checks',count:6,href:'./jason-revisit.html?set=targeted-week-3-6'},
 {id:'targeted-week-3-7',title:'🌱 Save for another day',count:4,href:'./jason-revisit.html?set=targeted-week-3-7'}
