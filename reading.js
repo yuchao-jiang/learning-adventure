@@ -17,6 +17,7 @@
    card.append(title,text,button,status);$('set-list').append(card);
   }
  }
+ function startFresh(set,previous=null){root.AdventureHistory?.flushTime();state=M.merge(state,M.load(localStorage));const row=M.start(state,set);if(previous){row.restartedFrom=previous;root.AdventureHistory?.event(activityFor(row.ids[0]),'summary','restart',{setId:set.id,previousAttemptId:previous},row.id)}root.AdventureHistory?.event(activityFor(row.ids[0]),'summary','start',{setId:set.id,setName:set.name,ids:row.ids,startedAt:row.startedAt,restartedFrom:previous},row.id);save();open(row.id)}
  function open(id,readonly=false){root.AdventureHistory?.flushTime();current=id;review=readonly;index=0;lastTick=Date.now();const row=state.attempts[id];if(!readonly){const previous=row.phase;M.advance(row);transition(row,previous)}view('practice');render()}
  function move(i){root.AdventureHistory?.flushTime();index=i;lastTick=Date.now();render()}
  function answerLabel(q,value){return Number.isInteger(value)&&q.options[value]!==undefined?String.fromCharCode(65+value)+'. '+q.options[value]:'Not answered'}
@@ -32,7 +33,7 @@
    label.append(input,document.createTextNode(String.fromCharCode(65+a)+'. '+option));$('answers').append(label);
   });
   $('result').textContent=locked?'First choice: '+answerLabel(q,row.answers[q.id]?.initial)+(M.checkDuration(row)>0?' · Before checking: '+answerLabel(q,row.first?.[q.id]):'')+' · Final answer: '+answerLabel(q,row.answers[q.id]?.value)+' · Correct answer: '+answerLabel(q,q.answer):'';
-  $('explanation').textContent=locked?q.explanation:'';
+  $('explanation').textContent=locked?q.explanation:'';const restart=$('restart-practice');if(restart)restart.hidden=!locked;
   $('question-nav').replaceChildren();row.ids.forEach((id,i)=>{const button=document.createElement('button');button.textContent=id+(row.flags[id]?.value?' ⚑':'');button.className=(i===index?'selected ':'')+(row.answers[id]?'answered':'');button.setAttribute('aria-label','Question '+id+(row.flags[id]?.value?', flagged':''));button.onclick=()=>move(i);$('question-nav').append(button)});
   $('previous').disabled=index===0;$('next').disabled=index===row.ids.length-1;$('check').hidden=locked||row.phase!=='solve';$('check').textContent=M.checkDuration(row)===0?'Finish practice ✓':'Check my work →';$('finish').hidden=locked||row.phase!=='check';
   if(!locked)root.AdventureHistory?.bind($('practice'),activityFor(q.id),String(q.id),row.id,row.phase);tickLabel(row);
@@ -45,6 +46,7 @@
   if(!rows.length)$('history-list').textContent='Your practices will appear here after you start.';
   for(const row of rows){if(row.setId?.startsWith('targeted-week-3-')){const item=document.createElement('div'),link=document.createElement('a');item.className='history-row';link.href='./jason-revisit.html?view=history&attempt='+encodeURIComponent(row.id);link.textContent='🌱 Little skill steps · '+new Date(row.startedAt).toLocaleString()+' · '+(row.phase==='done'?'See my ideas':'Continue');item.append(link);$('history-list').append(item);continue}const item=document.createElement('div'),text=document.createElement('div'),name=document.createElement('strong'),detail=document.createElement('p'),button=document.createElement('button');item.className='history-row';name.textContent=setFor(row)?.name||'English 1';detail.textContent=new Date(row.startedAt).toLocaleString()+' · '+(row.phase==='done'?'First choice '+score(row,'initial')+'/'+row.ids.length+' → '+score(row)+'/'+row.ids.length+(M.checkDuration(row)>0?' checked':' final'):answered(row)+'/'+row.ids.length+' answered · '+(row.phase==='check'?'Checking':'In progress'));button.textContent=row.phase==='done'?'See my work':'Continue →';button.onclick=()=>open(row.id,row.phase==='done');text.append(name,detail);item.append(text,button);$('history-list').append(item)}
  }
+ const restart=$('restart-practice');if(restart)restart.onclick=()=>{const row=state.attempts[current],set=setFor(row);if(row&&set)startFresh(set,row.id)};
  $('play').onclick=home;$('work').onclick=history;$('previous').onclick=()=>move(Math.max(0,index-1));$('next').onclick=()=>move(Math.min(state.attempts[current].ids.length-1,index+1));
  $('flag').onclick=()=>{const row=state.attempts[current],id=row.ids[index],now=Date.now();row.flags[id]={value:!row.flags[id]?.value,at:now};row.updatedAt=now;root.AdventureHistory?.event(activityFor(id),String(id),'flag',{flagged:row.flags[id].value},row.id);save();render()};
  $('check').onclick=()=>{const row=state.attempts[current],before=row.phase;M.check(row);transition(row,before);render()};$('finish').onclick=()=>{const row=state.attempts[current],before=row.phase;M.finish(row);transition(row,before);render()};
