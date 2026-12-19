@@ -180,6 +180,50 @@
     "week4-w4t6": {
       "title": "Thinking Skills · W4T6",
       "text": "Choose the best answer."
+    },
+    "oc-week3-w3m1": {
+      "title": "Maths · W3M1",
+      "text": "Choose the best answer."
+    },
+    "oc-week3-w3m2": {
+      "title": "Maths · W3M2",
+      "text": "Choose the best answer."
+    },
+    "oc-week3-w3m3": {
+      "title": "Maths · W3M3",
+      "text": "Choose the best answer."
+    },
+    "oc-week3-w3m4": {
+      "title": "Maths · W3M4",
+      "text": "Choose the best answer."
+    },
+    "oc-week3-w3e1": {
+      "title": "English · W3E1",
+      "text": "Choose the best answer."
+    },
+    "oc-week3-w3e2": {
+      "title": "English · W3E2",
+      "text": "Choose the best answer."
+    },
+    "oc-week3-w3e3": {
+      "title": "English · W3E3",
+      "text": "Choose the best answer."
+    },
+    "oc-week3-w3t1": {
+      "title": "Thinking Skills · W3T1",
+      "text": "Choose the best answer."
+    },
+    "oc-week3-w3t2": {
+      "title": "Thinking Skills · W3T2",
+      "text": "Choose the best answer."
+    },
+    "oc-week3-w3t3": {
+      "title": "Thinking Skills · W3T3",
+      "text": "Choose the best answer."
+    },
+    "oc-week3-w3t4": {
+      "title": "Thinking Skills · W3T4",
+      "text": "Choose the best answer."
     }
   },
   "questions": [
@@ -1016,6 +1060,197 @@
       "section": "week4-w4t6",
       "activity": "Thinking Skills · Week 4 revisit",
       "paper": "Week 4 revisit"
+    },
+    {
+      "id": "W3M1",
+      "subject": "Maths",
+      "text": "Chess: Amy, Ben, Cara and Dan. Football: Cara, Dan and Eva. Which children play BOTH games?",
+      "options": [
+        "Amy and Ben",
+        "Amy, Ben and Eva",
+        "Cara, Dan and Eva",
+        "Cara and Dan",
+        "Amy, Ben, Cara and Dan"
+      ],
+      "answer": 3,
+      "explanation": "Cara and Dan appear in each list. Amy and Ben play chess only; Eva plays football only.",
+      "skill": "Both groups",
+      "activity": "Maths · Week 3 revisit",
+      "paper": "Week 3 revisit",
+      "section": "oc-week3-w3m1"
+    },
+    {
+      "id": "W3M2",
+      "subject": "Maths",
+      "text": "Chess: Amy, Ben, Cara and Dan. Football: Cara, Dan and Eva. How many different children play AT LEAST ONE of the games?",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "7",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "At least one includes either game and both. The different children are Amy, Ben, Cara, Dan and Eva: five. Do not count Cara or Dan twice.",
+      "skill": "Counting each person once",
+      "activity": "Maths · Week 3 revisit",
+      "paper": "Week 3 revisit",
+      "section": "oc-week3-w3m2"
+    },
+    {
+      "id": "W3M3",
+      "subject": "Maths",
+      "text": "In a class of 24 children, 12 like drawing, 9 like dancing and 5 like both. Which statement is correct?",
+      "options": [
+        "21 like at least one and 3 like neither.",
+        "16 like at least one and 8 like neither.",
+        "11 like at least one and 13 like neither.",
+        "16 like at least one and 5 like neither.",
+        "21 like at least one and 8 like neither."
+      ],
+      "answer": 1,
+      "explanation": "The union is 12 + 9 − 5 = 16, so 24 − 16 = 8 like neither. The shared five were counted twice in 12 + 9.",
+      "skill": "Union and complement",
+      "activity": "Maths · Week 3 revisit",
+      "paper": "Week 3 revisit",
+      "section": "oc-week3-w3m3"
+    },
+    {
+      "id": "W3M4",
+      "subject": "Maths",
+      "text": "Ten children swim, eight cycle and four do both. How many do exactly ONE of these activities?",
+      "options": [
+        "4",
+        "8",
+        "14",
+        "10",
+        "18"
+      ],
+      "answer": 3,
+      "explanation": "Six swim only and four cycle only, giving ten. Exactly one excludes the four children in both activities.",
+      "skill": "Exactly one versus at least one",
+      "activity": "Maths · Week 3 revisit",
+      "paper": "Week 3 revisit",
+      "section": "oc-week3-w3m4"
+    },
+    {
+      "id": "W3E1",
+      "subject": "English",
+      "text": "The museum recorded 32 visitors on Monday and 47 on Tuesday. ‘Please check those figures,’ said the manager. What does figures mean here?",
+      "options": [
+        "The museum’s drawings.",
+        "The visitors’ body shapes.",
+        "The numerical visitor counts.",
+        "The dates of the visits."
+      ],
+      "answer": 2,
+      "explanation": "The figures are the numerical counts 32 and 47; use the surrounding visitor-record context.",
+      "skill": "Figure in context",
+      "activity": "English · Week 3 revisit",
+      "paper": "Week 3 revisit",
+      "section": "oc-week3-w3e1"
+    },
+    {
+      "id": "W3E2",
+      "subject": "English",
+      "text": "Sentence 1: Nina drew a tiny figure beside the tree. Sentence 2: The ticket figures showed that 65 children came. In which sentence does figure refer to numerical information?",
+      "options": [
+        "Sentence 1 only",
+        "Sentence 2 only",
+        "Both sentences",
+        "Neither sentence"
+      ],
+      "answer": 1,
+      "explanation": "In Sentence 2, ticket figures are numerical information. In Sentence 1, a figure is something drawn, such as a person or shape.",
+      "skill": "Different meanings in context",
+      "activity": "English · Week 3 revisit",
+      "paper": "Week 3 revisit",
+      "section": "oc-week3-w3e2"
+    },
+    {
+      "id": "W3E3",
+      "subject": "English",
+      "text": "The library report listed 18 books borrowed on Monday and 26 on Tuesday. ‘Tuesday’s figure is higher,’ said Zoe. Which statement correctly explains Zoe’s meaning?",
+      "options": [
+        "Tuesday’s picture was eight centimetres taller.",
+        "There were 26 books on the library shelves.",
+        "Eight books were borrowed on Tuesday.",
+        "Twenty-six books were borrowed on Tuesday, eight more than on Monday."
+      ],
+      "answer": 3,
+      "explanation": "Tuesday’s figure is the 26 borrowed books. It is eight more than Monday’s 18; the report does not describe picture height or books on shelves.",
+      "skill": "Using numerical information in context",
+      "activity": "English · Week 3 revisit",
+      "paper": "Week 3 revisit",
+      "section": "oc-week3-w3e3"
+    },
+    {
+      "id": "W3T1",
+      "subject": "Thinking Skills",
+      "text": "Daniel is in Group Blue. Everyone in Group Blue must bring a notebook. Daniel waits beside the door. Which statement MUST be true?",
+      "options": [
+        "Daniel is the only person bringing a notebook.",
+        "Everyone with a notebook is in Group Blue.",
+        "Daniel is waiting inside the classroom.",
+        "Daniel must bring a notebook."
+      ],
+      "answer": 3,
+      "explanation": "Daniel belongs to the group whose members must bring notebooks. The other statements are not supplied by the account.",
+      "skill": "Following named references and a rule",
+      "activity": "Thinking Skills · Week 3 revisit",
+      "paper": "Week 3 revisit",
+      "section": "oc-week3-w3t1"
+    },
+    {
+      "id": "W3T2",
+      "subject": "Thinking Skills",
+      "text": "Mia completed three maths quizzes last week. She checked those quizzes on Monday. Her teacher said her recent quizzes showed improvement. In this account, those quizzes refers to",
+      "options": [
+        "quizzes Mia will do next week.",
+        "the three maths quizzes completed last week.",
+        "three science quizzes.",
+        "all quizzes completed by Mia’s classmates."
+      ],
+      "answer": 1,
+      "explanation": "Those quizzes refers back to the three maths quizzes just mentioned. No science quizzes or classmates’ quizzes are described.",
+      "skill": "Tracking reference within an account",
+      "activity": "Thinking Skills · Week 3 revisit",
+      "paper": "Week 3 revisit",
+      "section": "oc-week3-w3t2"
+    },
+    {
+      "id": "W3T3",
+      "subject": "Thinking Skills",
+      "text": "A notebook is needed for every Drama and Music session. The timetable is Monday: Drama; Tuesday: Music; Wednesday: Drama; Thursday: Music; Friday: Art. Wednesday’s session is cancelled. How many remaining sessions need a notebook?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "Monday, Tuesday and Thursday need notebooks: three sessions. Drama and Music are types of session, not only two individual lessons.",
+      "skill": "Applying a rule to all relevant events",
+      "activity": "Thinking Skills · Week 3 revisit",
+      "paper": "Week 3 revisit",
+      "section": "oc-week3-w3t3"
+    },
+    {
+      "id": "W3T4",
+      "subject": "Thinking Skills",
+      "text": "Four children sit one on each side of a square table. Nia sits opposite Omar. Priya sits next to Nia. Which statement MUST be true?",
+      "options": [
+        "Priya sits next to Omar.",
+        "Priya is closest to an edge of the table.",
+        "Omar sits next to Nia.",
+        "Priya sits on Nia’s left."
+      ],
+      "answer": 0,
+      "explanation": "Both seats next to Nia are also next to Omar, who is opposite Nia. Priya could be on either side; edge distances are not given.",
+      "skill": "Necessary conclusions and unsupported assumptions",
+      "activity": "Thinking Skills · Week 3 revisit",
+      "paper": "Week 3 revisit",
+      "section": "oc-week3-w3t4"
     }
   ],
   "sets": [
@@ -1178,6 +1413,41 @@
         "W4T4",
         "W4T5",
         "W4T6"
+      ],
+      "checkMinutes": 0,
+      "practiceNote": "No timer · OC-style questions"
+    },
+    {
+      "id": "review-week-3-maths",
+      "name": "Week 3 · Maths · OC-style revisit",
+      "ids": [
+        "W3M1",
+        "W3M2",
+        "W3M3",
+        "W3M4"
+      ],
+      "checkMinutes": 0,
+      "practiceNote": "No timer · OC-style questions"
+    },
+    {
+      "id": "review-week-3-english",
+      "name": "Week 3 · English · OC-style revisit",
+      "ids": [
+        "W3E1",
+        "W3E2",
+        "W3E3"
+      ],
+      "checkMinutes": 0,
+      "practiceNote": "No timer · OC-style questions"
+    },
+    {
+      "id": "review-week-3-thinking",
+      "name": "Week 3 · Thinking Skills · OC-style revisit",
+      "ids": [
+        "W3T1",
+        "W3T2",
+        "W3T3",
+        "W3T4"
       ],
       "checkMinutes": 0,
       "practiceNote": "No timer · OC-style questions"
