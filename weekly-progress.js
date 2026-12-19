@@ -13,9 +13,9 @@ const reviewSets=[[
  {id:'review-week-2-english',title:'📖 Find the evidence'},
  {id:'review-week-2-thinking',title:'💡 Count & check'}
 ],[
- {id:'targeted-week-3-1',title:'🧮 Both, either and neither',count:4,href:'./jason-revisit.html?set=targeted-week-3-1'},
- {id:'targeted-week-3-3',title:'📖 What does figure mean?',count:3,href:'./jason-revisit.html?set=targeted-week-3-3'},
- {id:'targeted-week-3-4',title:'💡 Read the rule, keep the facts',count:4,href:'./jason-revisit.html?set=targeted-week-3-4'}
+ {id:'review-week-3-maths',title:'🧮 Maths · OC-style revisit',count:4},
+ {id:'review-week-3-english',title:'📖 English · OC-style revisit',count:3},
+ {id:'review-week-3-thinking',title:'💡 Thinking · OC-style revisit',count:4}
 ],[
  {id:'review-week-4-maths',title:'🧮 Maths · OC-style revisit',count:8},
  {id:'review-week-4-english',title:'📖 English · OC-style revisit',count:4},
